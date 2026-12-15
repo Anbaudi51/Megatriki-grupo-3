@@ -1,39 +1,33 @@
 
-from logica import OPCIONES_1_A_9
+# ============================================================
+# MODULO: interfaz.py
+# RESPONSABLE: Persona 1
+# DESCRIPCION: Todo lo que se DIBUJA en pantalla: el menu
+#              principal y el tablero de 81 casillas.
+# ============================================================
+
+from constantes import OPCIONES_1_A_9
 
 
 def mostrar_menu():
+    """Imprime el menu principal con sus 4 opciones."""
     print("\n=========================================")
     print("               MEGA TRIQUI               ")
     print("=========================================")
     print("1. Iniciar partida (Jugador X vs Jugador O)")
     print("2. Consultar las reglas")
-    print("3. Salir del programa")
+    print("3. Ver historial de partidas")
+    print("4. Salir del programa")
     print("=========================================")
-
-
-def mostrar_reglas():
-    print("\n=========================================")
-    print("          REGLAS DE MEGA TRIQUI          ")
-    print("=========================================")
-    print("1. Juegan dos personas locales: Jugador X y Jugador O (inicia X).")
-    print("2. El tablero principal tiene 9 tableros pequenos de 3x3 (81 casillas).")
-    print("3. Los tableros y las casillas se numeran del 1 al 9:")
-    print("      1 | 2 | 3")
-    print("      4 | 5 | 6")
-    print("      7 | 8 | 9")
-    print("4. En el primer turno, el Jugador X elige cualquier tablero y casilla.")
-    print("5. La casilla que elijas determina el tablero obligatorio para el rival.")
-    print("6. Si ese tablero ya fue ganado o esta lleno, el rival elige libremente.")
-    print("7. Ganas un tablero pequeno al lograr 3 simbolos en linea (y queda cerrado).")
-    print("8. Un tablero pequeno lleno sin ganador queda empatado (marca E).")
-    print("9. Gana quien consiga 3 tableros pequenos en linea en el tablero principal.")
-    print("   Si se resuelven los 9 tableros sin ganador, la partida es empate.")
-    print("Durante cualquier turno puedes escribir R para reiniciar o M para menu.")
-    print("=========================================\n")
 
 
 def mostrar_tablero(juego):
+    """Dibuja los 9 tableros pequenos, el tablero principal y la guia 1-9.
+
+    Recibe el diccionario 'juego' (ver crear_tablero en logica.py).
+    Marca con *[ T# ]* el tablero obligatorio para el siguiente turno.
+    """
+    # --- Encabezado: turno actual o aviso de partida finalizada ---
     print("\n=========================================")
     if juego["ganador"] != "" or juego["empate"]:
         print("      MEGA TRIQUI - PARTIDA FINALIZADA")
@@ -45,9 +39,11 @@ def mostrar_tablero(juego):
             print("  Tablero obligatorio: " + OPCIONES_1_A_9[juego["tablero_activo"]])
     print("=========================================")
 
+    # --- Los 9 tableros pequenos, de a tres por fila grande ---
     for fila_grande in range(3):
         inicio = fila_grande * 3
 
+        # Linea de titulos: [T1], [T2]... (con el ganador si ya se cerro)
         encabezados = []
         for col_grande in range(3):
             idx = inicio + col_grande
@@ -62,6 +58,7 @@ def mostrar_tablero(juego):
 
         print(encabezados[0] + " || " + encabezados[1] + " || " + encabezados[2])
 
+        # Las 3 filas internas de cada tablero pequeno
         for fila_pequena in range(3):
             bloques_fila = []
             for col_grande in range(3):
@@ -73,6 +70,7 @@ def mostrar_tablero(juego):
                 c1 = tablero_actual[base + 1]
                 c2 = tablero_actual[base + 2]
 
+                # Las casillas vacias se muestran como un punto
                 if c0 == "":
                     c0 = "."
                 if c1 == "":
@@ -87,6 +85,7 @@ def mostrar_tablero(juego):
         if fila_grande < 2:
             print("=========== || =========== || ===========")
 
+    # --- Tablero principal (resumen) junto a la guia de numeros ---
     print("\nTablero Principal:       Guia (1-9):")
     for fila in range(3):
         base = fila * 3
