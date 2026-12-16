@@ -1,0 +1,25 @@
+Mega Triqui
+
+Integrantes:
+
+Andrés Bautista Díaz: anbautistad@unal.edu.co
+Edisson Andrey Reyes Reyes: ereyesr@unal.edu.co
+Angel Stiven Mendez Martinez: anmendezm@unal.edu.co
+Yoja Daniel Bravo Anama: ybravoa@unal.edu.co
+
+descripción:
+ Juego de Mega Triqui en Python para dos jugadores
+locales por terminal. Hay 9 tableros pequeños de 3x3, y la casilla que
+elige un jugador define en qué tablero debe jugar su rival. Gana quien
+logre 3 tableros en línea.
+
+Funcionalidades:
+ - Partida de dos jugadores (X vs O) con tablero de 81 casillas.
+- Validación de jugadas y tablero obligatorio.
+- Detección de victoria y empate en cada tablero y en la partida.
+- Reiniciar partida o volver al menú en cualquier turno.
+- Lectura de las reglas desde un archivo (reglas.txt).
+- Registro y consulta del historial de resultados (historial.txt).
+
+link video YouTube:
+https://youtu.be/-2bNrPjUncw?si=-A4DSitxIwCNByOJ

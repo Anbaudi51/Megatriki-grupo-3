@@ -3,3 +3,4 @@ Gano el Jugador X
 Gano el Jugador O
 Gano el Jugador O
 Empate general
+Gano el Jugador O
