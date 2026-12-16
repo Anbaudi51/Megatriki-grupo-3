@@ -1,11 +1,3 @@
-
-# ============================================================
-# MODULO: interfaz.py
-# RESPONSABLE: Persona 1
-# DESCRIPCION: Todo lo que se DIBUJA en pantalla: el menu
-#              principal y el tablero de 81 casillas.
-# ============================================================
-
 from constantes import OPCIONES_1_A_9
 
 
@@ -104,5 +96,5 @@ def mostrar_tablero(juego):
         g1 = OPCIONES_1_A_9[base + 1]
         g2 = OPCIONES_1_A_9[base + 2]
 
-        print("  " + p0 + " | " + p1 + " | " + p2 + "               " + g0 + " | " + g1 + " | " + g2)
+        print("  " + p0 + " | " + p1 + " | " + p2 + " " + g0 + " | " + g1 + " | " + g2)
     print("")

@@ -74,6 +74,10 @@ def ejecutar_juego():
             input("Presiona Enter para volver al menu principal...")
 
         elif opcion == "3":
+            mostrar_historial()
+            input("Presiona Enter para volver al menu principal...")
+            
+        elif opcion == "4":
             print("Gracias por jugar Mega Triqui. Hasta pronto.")
             break
 

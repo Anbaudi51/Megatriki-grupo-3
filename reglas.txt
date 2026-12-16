@@ -1,0 +1,14 @@
+1. Juegan dos personas locales: Jugador X y Jugador O (inicia X).
+2. El tablero principal tiene 9 tableros pequenos de 3x3 (81 casillas).
+3. Los tableros y las casillas se numeran del 1 al 9:
+      1 | 2 | 3
+      4 | 5 | 6
+      7 | 8 | 9
+4. En el primer turno, el Jugador X elige cualquier tablero y casilla.
+5. La casilla que elijas determina el tablero obligatorio para el rival.
+6. Si ese tablero ya fue ganado o esta lleno, el rival elige libremente.
+7. Ganas un tablero pequeno al lograr 3 simbolos en linea (y queda cerrado).
+8. Un tablero pequeno lleno sin ganador queda empatado (marca E).
+9. Gana quien consiga 3 tableros pequenos en linea en el tablero principal.
+   Si se resuelven los 9 tableros sin ganador, la partida es empate.
+Durante cualquier turno puedes escribir R para reiniciar o M para menu.

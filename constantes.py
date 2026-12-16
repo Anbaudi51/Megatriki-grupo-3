@@ -1,11 +1,3 @@
-# ============================================================
-# MODULO: constantes.py
-# RESPONSABLE: Persona 1
-# DESCRIPCION: Valores fijos que usan todos los demas modulos.
-# ============================================================
-
-# Combinaciones de posiciones (indices 0-8) que forman una linea de 3.
-# Se usa tanto en los tableros pequenos como en el tablero principal.
 LINEAS_GANADORAS = (
     (0, 1, 2),  # filas
     (3, 4, 5),
