@@ -1,8 +1,3 @@
-# ============================================================
-# PROYECTO: MEGA TRIQUI (ULTIMATE TIC-TAC-TOE) EN TERMINAL
-# Modalidad: Dos jugadores locales (Jugador X vs Jugador O)
-# ============================================================
-
 LINEAS_GANADORAS = (
     (0, 1, 2),
     (3, 4, 5),
